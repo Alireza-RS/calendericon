@@ -1,9 +1,7 @@
 {
   "name": "calendericon",
   "main": "worker.js",
-  "compatibility_date": "2025-11-21"
-}
-{
+  "compatibility_date": "2025-11-21",
   "observability": {
     "logs": {
       "enabled": true,
