@@ -23,6 +23,11 @@ export default {
 <svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style>
+      @font-face {
+        font-family: "Letterata";
+        src: url("Letterata.woff2") format("woff2");
+      }
+
       /* Header strip background (warm espresso) */
       .header-bg { fill: #5A4B41; }
     
@@ -32,20 +37,28 @@ export default {
       /* Month text (cream against the dark header) */
       .month-text {
         fill: #EDE3D2;
-        font: 700 41px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-family: "Letterata";
+        font-weight: 700;
+        font-size: 41px;
       }
     
       /* Day number (deep roasted-black brown) — extremely high contrast */
-      .day-text  {
+      .day-text {
         fill: #0E0A07;
-        font: 700 122px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-family: "Letterata";
+        font-weight: 700;
+        font-size: 122px;
       }
+
     
       /* Weekday text (dark warm espresso) */
-      .weekday-text{
+      .weekday-text {
         fill: #3A2F28;
-        font: 700 36px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-family: "Letterata";
+        font-weight: 700;
+        font-size: 36px;
       }
+
     
       /* Accent dots (warm bronze) */
       .dot {
