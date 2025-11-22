@@ -24,8 +24,8 @@ export default {
   <defs>
     <style>
       @font-face {
-        font-family: "Letterata";
-        src: url("Letterata.woff2") format("woff2");
+        font-family: "Literata";
+        src: url("Literata.woff2") format("woff2");
       }
 
       /* Header strip background (warm espresso) */
@@ -37,7 +37,7 @@ export default {
       /* Month text (cream against the dark header) */
       .month-text {
         fill: #EDE3D2;
-        font-family: "Letterata";
+        font-family: "Literata";
         font-weight: 700;
         font-size: 41px;
       }
@@ -45,7 +45,7 @@ export default {
       /* Day number (deep roasted-black brown) — extremely high contrast */
       .day-text {
         fill: #0E0A07;
-        font-family: "Letterata";
+        font-family: "Literata";
         font-weight: 700;
         font-size: 122px;
       }
@@ -54,7 +54,7 @@ export default {
       /* Weekday text (dark warm espresso) */
       .weekday-text {
         fill: #3A2F28;
-        font-family: "Letterata";
+        font-family: "Literata";
         font-weight: 700;
         font-size: 36px;
       }
