@@ -114,7 +114,7 @@ export default {
   <circle cx="172" cy="64" r="6" class="dot"/>
 
   <!-- Day number -->
-  <text x="50%" y="180" class="day-text" text-anchor="middle">${day}</text>
+  <text x="50%" y="181" class="day-text" text-anchor="middle">${day}</text>
 
   <!-- Weekday -->
   <text x="38" y="220" class="weekday-text">${weekday}</text>
