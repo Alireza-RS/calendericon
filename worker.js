@@ -76,7 +76,7 @@ export default {
         fill: #0E0A07;
         font-family: "Literata";
         font-weight: 700;
-        font-size: 122px;
+        font-size: 121px;
       }
 
       /* Weekday text */
