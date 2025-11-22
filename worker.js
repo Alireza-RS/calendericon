@@ -74,10 +74,12 @@ export default {
   <circle cx="172" cy="64" r="6" class="dot"/>
 
   <!-- Day number -->
-  <text x="128" y="175" text-anchor="middle" class="day-text">${day}</text>
+  <text x="50%" y="175" class="day-text" text-anchor="middle">${day}</text>
+
 
   <!-- Weekday -->
-  <text x="40" y="215" class="weekday-text">${weekday}</text>
+  <text x="38" y="217" class="weekday-text">${weekday}</text>
+  
 </svg>`;
 
     return new Response(svg, {
