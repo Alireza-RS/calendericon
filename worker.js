@@ -92,7 +92,7 @@ export default {
   <rect x="16" y="16" width="224" height="224" rx="30" ry="30" class="body-bg"/>
 
   <!-- Header strip -->
-  <rect x="16" y="16" width="224" height="80" rx="30" ry="30" class="header-bg"/>
+  <rect x="16" y="16" width="224" height="76" rx="30" ry="30" class="header-bg"/>
 
   <!-- Month -->
   <text x="33" y="68" class="month-text">${month}</text>
@@ -106,11 +106,11 @@ export default {
   <circle cx="172" cy="64" r="6" class="dot"/>
 
   <!-- Day number -->
-  <text x="50%" y="175" class="day-text" text-anchor="middle">${day}</text>
+  <text x="50%" y="180" class="day-text" text-anchor="middle">${day}</text>
 
 
   <!-- Weekday -->
-  <text x="38" y="217" class="weekday-text">${weekday}</text>
+  <text x="38" y="220" class="weekday-text">${weekday}</text>
   
 </svg>`;
 
