@@ -113,12 +113,13 @@ export default {
   <text x="38" y="220" class="weekday-text">${weekday}</text>
   
 </svg>`;
-
     return new Response(svg, {
       headers: {
         "Content-Type": "image/svg+xml; charset=utf-8",
         // So it updates correctly as the day changes
         "Cache-Control": "no-store, max-age=0",
+        // Allow the browser to use fonts inside this SVG when it's loaded as an <img> or background
+        "Access-Control-Allow-Origin": "*"
       },
     });
   },
