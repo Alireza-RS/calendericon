@@ -25,7 +25,26 @@ export default {
     <style>
       @font-face {
         font-family: "Literata";
-        src: url("Literata.woff2") format("woff2");
+        src: url("https://raw.githubusercontent.com/MiserMagus/calendericon/main/Literata/Literata-Regular.ttf");
+        font-weight: 400;
+      }
+      
+      @font-face {
+        font-family: "Literata";
+        src: url("https://raw.githubusercontent.com/MiserMagus/calendericon/main/Literata/Literata-Medium.ttf");
+        font-weight: 500;
+      }
+      
+      @font-face {
+        font-family: "Literata";
+        src: url("https://raw.githubusercontent.com/MiserMagus/calendericon/main/Literata/Literata-SemiBold.ttf");
+        font-weight: 600;
+      }
+      
+      @font-face {
+        font-family: "Literata";
+        src: url("https://raw.githubusercontent.com/MiserMagus/calendericon/main/Literata/Literata-Bold.ttf");
+        font-weight: 700;
       }
 
       /* Header strip background (warm espresso) */
@@ -55,7 +74,7 @@ export default {
       .weekday-text {
         fill: #3A2F28;
         font-family: "Literata";
-        font-weight: 700;
+        font-weight: 600;
         font-size: 36px;
       }
 
