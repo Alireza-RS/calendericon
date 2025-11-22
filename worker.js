@@ -23,6 +23,11 @@ export default {
 <svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style>
+      @font-face {
+        font-family: "Literata";
+        src: url("Literata.woff2") format("woff2");
+      }
+
       /* Header strip background (warm espresso) */
       .header-bg { fill: #5A4B41; }
     
@@ -32,20 +37,28 @@ export default {
       /* Month text (cream against the dark header) */
       .month-text {
         fill: #EDE3D2;
-        font: 700 41px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-family: "Literata";
+        font-weight: 700;
+        font-size: 41px;
       }
     
       /* Day number (deep roasted-black brown) — extremely high contrast */
-      .day-text  {
+      .day-text {
         fill: #0E0A07;
-        font: 700 122px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-family: "Literata";
+        font-weight: 700;
+        font-size: 122px;
       }
+
     
       /* Weekday text (dark warm espresso) */
-      .weekday-text{
+      .weekday-text {
         fill: #3A2F28;
-        font: 700 36px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-family: "Literata";
+        font-weight: 700;
+        font-size: 36px;
       }
+
     
       /* Accent dots (warm bronze) */
       .dot {
@@ -74,10 +87,12 @@ export default {
   <circle cx="172" cy="64" r="6" class="dot"/>
 
   <!-- Day number -->
-  <text x="0" y="175" class="day-text">${day}</text>
+  <text x="50%" y="175" class="day-text" text-anchor="middle">${day}</text>
+
 
   <!-- Weekday -->
-  <text x="40" y="215" class="weekday-text">${weekday}</text>
+  <text x="38" y="217" class="weekday-text">${weekday}</text>
+  
 </svg>`;
 
     return new Response(svg, {
